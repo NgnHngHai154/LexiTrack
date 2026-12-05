@@ -1,0 +1,41 @@
+# Runtime dependencies (mirrors [project.dependencies] in pyproject.toml).
+# Ranges are lower bounds. After the first successful install, freeze exact
+# versions (pip freeze / uv pip compile) and commit them.
+# `fsrs` MUST be pinned exactly once chosen: a version change can change
+# review schedules (SDD 7.1).
+
+# Web framework
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+email-validator>=2.1
+
+# Config and validation
+pydantic>=2.7
+pydantic-settings>=2.3
+
+# Database
+sqlalchemy>=2.0.30
+alembic>=1.13
+psycopg[binary]>=3.2
+
+# Auth and security
+argon2-cffi>=23.1
+pyjwt>=2.8
+
+# Shared dictionary cache
+redis>=5.0
+
+# External APIs (dictionary / AI adapters)
+httpx>=0.27
+tenacity>=8.3
+
+# Spaced repetition
+fsrs>=5.0,<6
+
+# Time zones
+tzdata>=2024.1
+
+# Observability
+structlog>=24.1
+sentry-sdk>=2.5,<3
