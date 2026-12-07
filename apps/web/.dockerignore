@@ -1,8 +1,0 @@
-.env
-.env.*
-.git
-.next
-coverage
-node_modules
-next-env.d.ts
-*.tsbuildinfo
